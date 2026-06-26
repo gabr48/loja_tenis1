@@ -1,0 +1,143 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/***HEADER***/
+header {
+    width: 100%;
+    background-color: rgb(172, 177, 175);
+    height: 15vh;
+    display: flex;
+    align-items: center;
+}
+#logo {
+    flex-grow: 1;
+    height: 80%;
+    border: 1px solid black;
+}
+#menu{
+
+    flex-grow: 3;
+    height: 80%;
+    border: 1px solid black;
+}
+#botao {
+    flex-grow: 1;
+    height: 80%;
+    border: 1px solid black;
+}
+
+/****SECTION BANNER****/
+#banner {
+    display: flex;
+}
+
+#texto {
+    height: 40vh;
+    flex-grow: 1;
+    background-color: bisque;
+}
+
+#imagem {
+    height: 40vh;
+    flex-grow: 2;
+    background-color: rgb(211, 130, 32);
+}
+
+/****SECTION DESTAQUE****/
+
+#destaque {
+    display: flex;
+}
+
+.cards {
+    flex-grow: 1;
+    height: 30vh;
+    background-color: rgb(138, 95, 95);
+    border: 1px solid black;
+
+}
+
+footer {
+        width: 100%;
+        background-color: rgb(40, 201, 147);
+        height: 15vh;
+    
+}
+
+/****MEDIAQUERIE****/
+
+/****RESOLUÇÃO ATÉ 420PX****/
+
+/*SUMIR LOGO, TEXTO SOME, DESTAQUE UM EMBAIXO DO OUTRO*/
+
+/****RESOLUÇÃO ATÉ 700PX****/
+
+/*LOGO FICA EM CIMA, MENU 70% E BOTÃO 30%, TEXTO SOBRE IMG, DESTAQUE EXIBIÇÃO DE 2 PRODUTOS*/
+
+
+@media (max-width: 700px) {
+    header {
+        display: flex;
+        flex-wrap: wrap;
+        height: 30vh;
+
+    }
+    #logo {
+        width: 100%;
+        height: 15vh;
+    }
+    #menu{
+        width: 70%;
+        height: 15vh;
+        
+    }
+    #botao {
+        width: 30%;
+        height: 15vh;
+    }
+    #destaque {
+        display: flex;
+        flex-wrap: wrap;
+
+    }
+    .cards {
+
+        width: 50%;
+    }
+    #banner {
+        flex-wrap: wrap;
+    }
+    #texto {
+        width: 100%;
+    }
+    #imagem {
+        width: 100%;
+    }
+}
+
+@media (max-width: 420px) {
+
+    #logo { 
+        display: none;
+
+    }
+    #texto { 
+
+        display: none;
+    }
+    #destaque {
+        flex-direction: column;
+    }
+    .cards {
+
+        width: 100%;
+    }
+    header {
+        
+        height: 15vh;
+
+    }
+}
